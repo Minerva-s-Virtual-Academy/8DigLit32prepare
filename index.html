@@ -1,0 +1,85 @@
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 20px;">
+    <header style="border-bottom: 3px solid #007BA6; padding-bottom: 10px; margin-bottom: 30px;">
+        <h1 style="color: #007ba6; margin-bottom: 5px;">Week 3: Corporate Identity &amp; Master Templates</h1>
+        <p style="color: #00796b; font-weight: bold; font-style: italic;">Instruction: Complete this pre-learning module and try the interactive simulator to prepare for our live lesson. (Est. Time: 20 mins)</p>
+    </header>
+    
+    <section style="margin-bottom: 40px;">
+        <h2 style="color: #007ba6;">1. Watch &amp; Learn</h2>
+        <p style="color: #00796b;">Instruction: Watch the video below. Pay close attention to how big brands ensure their documents always look identical, no matter which employee creates them.</p>
+        <div style="background-color: #f9f9f9; border: 2px dashed #ccc; padding: 40px; text-align: center; border-radius: 8px;">
+            <p style="color: #666;">[PASTE YOUR CANVAS STUDIO EMBED CODE HERE]</p>
+        </div>
+    </section>
+    
+    <section style="margin-bottom: 40px;">
+        <h2 style="color: #007ba6;">2. Key Concepts</h2>
+        <p>In the professional world, a company's visual presentation is tied to its reputation. To maintain a professional look, companies establish a strict <strong style="color: #c62828;">Corporate Identity</strong>. This is a specific set of rules detailing how a business presents itself to the public, including approved logos, exact brand colours, and set typography (fonts).</p>
+        <p>If every employee designed their own letters or reports from scratch, the brand would look messy and inconsistent. To prevent this, companies use automated design settings.</p>
+        
+        <div style="background-color: #eef7fa; padding: 20px; border-radius: 8px; border-left: 5px solid #007BA6; margin: 20px 0;">
+            <h4 style="margin-top: 0; color: #007ba6;">Master Documents &amp; Templates</h4>
+            <p>A <strong style="color: #c62828;">Master Document</strong> or <strong style="color: #c62828;">Template</strong> is a predefined, reusable file layout that fixes core design elements—such as margins, headers, footers, and font styles—in place. Employees use templates to generate daily paperwork quickly, ensuring the layout remains locked while only the text content changes.</p>
+        </div>
+        
+        <p>By enforcing templates, businesses stop "design drift" and save hours of work, because staff do not have to redesign layouts every single day.</p>
+    </section>
+
+    <section style="margin-bottom: 40px; background-color: #f5f5f5; padding: 20px; border-radius: 8px; border: 1px solid #ddd;">
+        <h2 style="color: #007ba6; margin-top: 0;">3. Interactive Workspace: Template vs Document</h2>
+        <p style="color: #00796b;">Instruction: Click the buttons below to interact with the workspace and see the difference between editing a locked Master Template and a regular file.</p>
+        
+        <div style="margin-bottom: 15px; text-align: center;">
+            <button onclick="showTemplateMode()" style="background-color: #007BA6; color: white; border: none; padding: 10px 15px; font-weight: bold; border-radius: 4px; cursor: pointer; margin-right: 10px;">Simulate: Editing a Template</button>
+            <button onclick="showDocumentMode()" style="background-color: #00796B; color: white; border: none; padding: 10px 15px; font-weight: bold; border-radius: 4px; cursor: pointer;">Simulate: Editing a Document</button>
+        </div>
+
+        <div id="workspaceBox" style="background-color: white; border: 2px solid #007BA6; padding: 20px; border-radius: 6px; min-height: 120px; transition: all 0.3s ease;">
+            <p style="text-align: center; color: #777; font-style: italic; margin-top: 35px;">Click one of the buttons above to boot up the workspace simulator!</p>
+        </div>
+
+        <script>
+            function showTemplateMode() {
+                var box = document.getElementById('workspaceBox');
+                box.style.border = "2px solid #c62828";
+                box.innerHTML = "<h4 style='color: #c62828; margin-top: 0;'>🔧 System Mode: Master Layout Editor</h4>" +
+                                "<p><strong>What is happening:</strong> You are changing the base settings. If you change the header font to <em>Arial</em> or change the banner to <span style='color:#007BA6; font-weight:bold;'>Teal Blue</span> here, <strong>every single new document</strong> created by the company from now on will automatically update to look exactly like this.</p>";
+            }
+            function showDocumentMode() {
+                var box = document.getElementById('workspaceBox');
+                box.style.border = "2px solid #00796B";
+                box.innerHTML = "<h4 style='color: #00796B; margin-top: 0;'>📝 System Mode: Standard Employee User</h4>" +
+                                "<p><strong>What is happening:</strong> You are typing a sales report using the template. The corporate colours, font sizes, and logos are <strong>completely locked</strong> so you cannot accidentally break them. You can only type your text. The design stays perfectly professional.</p>";
+            }
+        </script>
+    </section>
+    
+    <section style="margin-bottom: 40px;">
+        <h2 style="color: #007ba6;">4. Quick Check</h2>
+        <p style="color: #00796b;">Instruction: Tap the questions below to reveal the answers and check your understanding.</p>
+        
+        <div style="margin-bottom: 10px;">
+            <details style="background: #fff; border: 1px solid #007BA6; border-radius: 4px; padding: 10px; cursor: pointer;">
+                <summary style="font-weight: bold; color: #007ba6;">What is the main benefit of a template for a busy office worker?</summary>
+                <p style="padding-top: 10px; border-top: 1px solid #eee;">It saves a massive amount of <strong>time</strong> and ensures <strong>efficiency</strong>. The worker does not need to worry about formatting rules, grid alignments, or brand rules; they just type the information into the pre-set spaces.</p>
+            </details>
+        </div>
+        
+        <div style="margin-bottom: 10px;">
+            <details style="background: #fff; border: 1px solid #007BA6; border-radius: 4px; padding: 10px; cursor: pointer;">
+                <summary style="font-weight: bold; color: #007ba6;">What elements are typically locked down within a company's Corporate Identity style kit?</summary>
+                <p style="padding-top: 10px; border-top: 1px solid #eee;">The company <strong>logos</strong>, the precise <strong>colour hex codes</strong>, the specific corporate <strong>fonts</strong>, and the structural page <strong>margins</strong>.</p>
+            </details>
+        </div>
+    </section>
+    
+    <section style="background-color: #e0f2f1; padding: 25px; border-radius: 8px; border: 2px solid #00796B;">
+        <h2 style="color: #007ba6; margin-top: 0;">5. Pre-Lesson Task</h2>
+        <p style="color: #00796b; font-weight: bold;">Instruction: Complete this quick observational challenge before our live lesson.</p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Inspect a school document:</strong> Open a school newsletter, the school website, or a formal document sent home to your parents.</li>
+            <li><strong>Spot the recurring themes:</strong> Identify <strong>two design elements</strong> that appear consistently across them (e.g., the exact position of the school shield logo, or the specific shade of blue/green used for headings).</li>
+            <li><strong>Be ready to share:</strong> Keep a note of these design rules to use in our live session when we begin building our own automated brand asset templates!</li>
+        </ul>
+    </section>
+</div>
